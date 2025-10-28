@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "723087359531",
+    "project_id": "webrtc-demo-app-57d48",
+    "storage_bucket": "webrtc-demo-app-57d48.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:723087359531:android:2cf8e9bbffb7ecf041b46e",
+        "android_client_info": {
+          "package_name": "com.fasialnaseer.dev.webrtc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA_xAkC7Q0qBzhmNSi8A1BHrd81F2qM8s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
